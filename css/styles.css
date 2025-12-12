@@ -1,0 +1,215 @@
+/* COGS3 studyBuddy specific styles go here. */
+#title {
+    background-image: linear-gradient(to top, #fac46d, #f7934c);
+    padding-bottom: 30px;
+    font-family: "Emilys Candy", sans-serif;
+}
+#features {
+    font-family: "Emilys Candy", sans-serif;
+    background-image: linear-gradient(to bottom, #fac46d, #fac46d);
+    padding-bottom: 10px;
+}
+#testimonials{
+    font-family: "Emilys Candy", sans-serif;
+    background-image: linear-gradient(to bottom, #fac46d, #d2732e);
+    padding-bottom: 100px;
+}
+#pricing {
+    font-family: "Emilys Candy", sans-serif;
+    background-image: linear-gradient(to bottom, #d2732e, #e88742);
+    padding-bottom: 50px;
+}
+#cta{
+    font-family: "Emilys Candy", sans-serif;
+    background-image: linear-gradient(to bottom, #e88742, #e88742);
+    padding-top: 50px;
+}
+#footer {
+    font-family: "Emilys Candy", sans-serif;
+    background-image: linear-gradient(to bottom, #e88742, #a86636);
+    padding-bottom: 5px;
+    padding-top: 80px;
+}
+button:active {
+    opacity: 50%;
+}
+
+button.intro {
+    background-color: white;
+    border: none;
+    border-radius: 23px;
+    padding-left: 50px; padding-right: 50px; padding-top: 10px; padding-bottom: 10px;
+    margin-top: 10px;
+    transition: transform 0.5s ease, background-color 0.5s ease, color 0.3s ease;
+}
+button.intro:hover {
+    color: white;
+    background-color: #c95f02;
+    transform: scale(1.05);
+}
+button.end {
+    background-color: white;
+    border: none;
+    border-radius: 50px;
+    padding-left: 50px; padding-right: 50px; padding-top: 10px; padding-bottom: 10px;
+}
+button.sign {
+    border: 1px solid black;
+    background-color: transparent;
+    padding: 3px; padding-left: 10px; padding-right: 10px;
+    border-radius: 20px;
+    transition: transform 0.5s ease, background-color 0.5s ease;
+}
+button.sign_one:hover {
+    background-color: #c3c5c3;
+}
+button.sign_two:hover {
+    background-color: #c6c6fb;
+}
+button.sign_three:hover {
+    background-color: #ee912d;
+}
+button.sign:hover {
+    transform: scale(1.05);
+}
+
+a.navbar-brand{
+    font-weight: 600;
+    border: 3px dotted black;
+    border-radius: 20px;
+    padding-left: 12px; 
+    padding-right: 12px;
+    background-color: rgb(232, 123, 7);
+    box-shadow: 4px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+a.navbar-brand:hover {
+    transform: scale(1.04);
+    box-shadow: 8px 10px rgba(0, 0, 0, 0.1);
+}
+a.nav-link:hover {
+    text-decoration: underline;
+}
+nav.navbar {
+    padding-left: 50px;
+    padding-top: 20px;
+}
+
+h1.intro span{
+    display: inline-block;
+    transition: transform 0.5s ease;
+}
+h1.intro span:hover {
+    transform: scale(1.05)
+}
+h4.discount {
+    padding: 10px;
+    border-radius: 20px;
+}
+img.title_image{
+    transform: rotate(15deg);
+    transition: transform 0.5s ease;
+}
+@media (max-width: 1028px ) {
+    img.title_image {
+        transform: rotate(0);
+    }
+}
+
+.card{
+    border: none;
+    font-family: "Emilys Candy", sans-serif;
+    color: white;
+    border-radius: 15px;
+    margin-top: 50px;
+    background: linear-gradient(to top, rgb(238, 159, 40), #f35831);
+    transition: transform 0.5s ease, box-shadow 0.5s ease, opacity 0.8s ease;
+}
+.card_one{
+    animation: float 3.5s ease infinite;
+}
+.card_two{
+    animation: float 3.8s ease infinite;
+}
+.card_three{
+    animation: float 4s ease infinite;
+}
+.card:hover {
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.1);
+}
+.card_one:hover {
+    transform: scale(1.05) rotateX(15deg) rotateY(-15deg) translateY(-8px);
+}
+.card_two:hover {
+    transform: scale(1.05) rotateX(15deg) rotateY(-15deg) translateY(-8px);
+}
+.card_three:hover {
+    transform: scale(1.05) rotateX(15deg) rotateY(-15deg) translateY(-8px);
+}
+.card .icon_test{
+    transition: color 0.3s ease;
+}
+.card:hover .icon_test{
+    color:#FFD700;
+}
+.price_one{
+    color: black;
+    border: 0.5px solid rgb(0, 0, 0);
+    background-image: linear-gradient(to bottom, #c7c8c7, white);
+}
+.price_two{
+    color: black;
+    border: 0.5px solid rgb(0, 0, 0);
+    background-image: linear-gradient(to bottom, #c9c9f8, white);
+}
+.price_three {
+    color: black;
+    border: 0.5px solid black;
+    background-image: linear-gradient(to bottom, #f89d52, white);
+}
+.price_one:hover {
+    box-shadow: 0 40px 8px rgba(82, 82, 82, 0.1);
+    transform: translateY(10px) scale(1.02);
+    background-image: linear-gradient(to bottom, #c5c6c5, white);
+}
+
+.price_two:hover {
+    transform: translateY(10px) scale(1.02);
+    box-shadow: 0 40px 8px rgba(82, 82, 82, 0.1);
+    background-image: linear-gradient(to bottom, #c6c6fb, white);
+}
+
+.price_three:hover {
+    transform: translateY(10px) scale(1.02);
+    box-shadow: 0 40px 8px rgba(82, 82, 82, 0.1);
+    background-image: linear-gradient(to bottom, #f9994a, white);
+}
+span.imp {
+    font-family: "Creepster", sans-serif;
+    font-size: 60px;
+    background: linear-gradient(270deg, #1f1300, #cc5803, #f7934c, #e8441f);
+    background-size: 700%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: color_change 10s ease infinite;
+}
+span.s_end {
+    font-size: 30px;
+}
+@keyframes color_change {
+    0% { 
+        background-position: 0% 50%; 
+    }
+    50% { 
+        background-position: 100% 50%; 
+    }
+    100% { 
+        background-position: 0% 50%; 
+    }
+}
+@keyframes float {
+    0% { transform: translateY(0px);}
+    50% {transform: translateY(-20px);}
+    100%{transform: translateY(0px);}
+}
+
